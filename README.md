@@ -88,25 +88,31 @@ As an extension of the original project, a continuous-time PID controller was de
 
 ### Linear Closed-Loop Simulink Model
 
-![Linear Closed-Loop Model](PID_Control/Results/linear_closed_loop.png)
+![Linear Closed-Loop Model](Results/linear_closed_loop.png)
 
 The controller was implemented using a state-space representation of the linearized system and a negative feedback configuration.
 
 ### Step Response
 
-![Step Response](PID_Control/Results/step_response.png)
+![Step Response](Results/step_response.png)
 
 The unit-step response demonstrates convergence toward the reference value with limited overshoot.
 
 ### Linear Model Response
 
-![Linear Response](PID_Control/Results/linear_response.png)
+![Linear Response](Results/linear_response.png)
 
 The linear model starts with an initial angular displacement of 0.01 rad and converges toward the upright equilibrium position under PID control.
 
+### Nonlinear Model Response
+
+![Nonlinear Response](Results/nonlinear_response.png)
+
+The PID controller was also implemented in the nonlinear Simulink model to evaluate its performance.
+
 ### Linear and Nonlinear Model Comparison
 
-![Model Comparison](PID_Control/Results/model_comparison.png)
+![Model Comparison](Results/model_comparison.png)
 
 Both models demonstrate convergence toward the upright angular reference.
 
@@ -127,7 +133,7 @@ Since the angular reference is zero, the linear and nonlinear simulation oversho
 
 ## Stability Analysis
 
-![Stability Analysis](PID_Control/Results/stability_analysis.png)
+![Stability Analysis](Results/stability_analysis.png)
 
 *Visualization reconstructed from MATLAB numerical outputs.*
 
@@ -141,7 +147,7 @@ Simulation data was exported to the MATLAB Workspace to visualize the movement o
 
 A MATLAB animation script was developed to demonstrate the pendulum's angular response and cart displacement over time.
 
-![Pendulum Animation](PID_Control/Results/pendulum_animation.png)
+![Pendulum Animation](Results/pendulum_animation.png)
 
 ## Project Files
 
